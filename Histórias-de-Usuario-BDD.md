@@ -1,0 +1,124 @@
+# Histórias de Usuário e Cenários para Chatbot de Atendimento ao Cliente
+
+## História de Usuário 1: Obter Respostas Rápidas sobre Pedidos
+**Como cliente, quero obter respostas rápidas sobre meus pedidos para não precisar ligar para o suporte.**
+
+### Cenário 1: Pedido rastreado com sucesso
+- **Dado** que o cliente informa o número do pedido corretamente  
+- **Quando** solicitar o status do pedido ao chatbot  
+- **Então** o chatbot deve retornar o status atualizado do pedido  
+
+### Cenário 2: Número de pedido inválido
+- **Dado** que o cliente fornece um número de pedido inválido  
+- **Quando** tentar rastrear o pedido  
+- **Então** o chatbot deve pedir que o cliente verifique e informe o número correto  
+
+### Cenário 3: Cliente não lembra o número do pedido
+- **Dado** que o cliente não lembra o número do pedido  
+- **Quando** perguntar sobre o status do pedido sem fornecer o número  
+- **Então** o chatbot deve orientar o cliente a encontrar o número do pedido (por exemplo, no e-mail de confirmação) ou oferecer assistência adicional  
+
+---
+
+## História de Usuário 2: Transferência para Atendimento Humano
+**Como cliente, quero ser transferido para um atendente humano se o chatbot não resolver meu problema.**
+
+### Cenário 1: Chatbot identifica dificuldade
+- **Dado** que o cliente já fez 3 tentativas sem solução  
+- **Quando** o chatbot detectar que não consegue resolver  
+- **Então** o cliente deve ser transferido automaticamente para atendimento humano  
+
+### Cenário 2: Cliente solicita diretamente o atendimento humano
+- **Dado** que o cliente escreve "falar com atendente" ou similar  
+- **Quando** o chatbot interpretar essa intenção  
+- **Então** deve iniciar o redirecionamento para o suporte humano  
+
+### Cenário 3: Chatbot não consegue responder a uma pergunta específica
+- **Dado** que o chatbot não possui a resposta para uma pergunta específica do cliente  
+- **Quando** o cliente faz a pergunta  
+- **Então** o chatbot deve informar que não possui a resposta e oferecer a opção de ser transferido para um atendente humano  
+
+---
+
+## História de Usuário 3: Saber os Horários de Atendimento da Loja
+**Como cliente, quero saber os horários de atendimento da loja.**
+
+### Cenário 1: Cliente pergunta o horário
+- **Dado** que o cliente pergunta "Qual o horário de funcionamento?"  
+- **Quando** o chatbot identificar essa pergunta  
+- **Então** deve responder com os horários atualizados  
+
+### Cenário 2: Cliente pergunta sobre horários em feriados
+- **Dado** que o cliente pergunta sobre horários de atendimento em um feriado específico  
+- **Quando** o chatbot recebe a pergunta "Vocês estarão abertos no Natal?"  
+- **Então** o chatbot deve responder com os horários de atendimento para o feriado mencionado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional  
+
+---
+
+## História de Usuário 4: Responder Dúvidas Frequentes
+**Como cliente, quero obter respostas para minhas dúvidas frequentes rapidamente através do chatbot, para evitar a necessidade de contato com o suporte humano.**
+
+### Cenário 1: Dúvida sobre o status de um pedido (pedido existente)
+- **Dado** que o cliente pergunta sobre o status do pedido com número "12345"  
+- **E** que o pedido "12345" está com o status "Em trânsito"  
+- **Quando** o chatbot recebe a pergunta "Qual o status do meu pedido 12345?"  
+- **Então** o chatbot deve responder que o pedido "12345" está "Em trânsito"  
+
+### Cenário 2: Dúvida sobre formas de pagamento aceitas
+- **Dado** que o cliente pergunta sobre as formas de pagamento  
+- **Quando** o chatbot recebe a pergunta "Quais formas de pagamento vocês aceitam?"  
+- **Então** o chatbot deve listar as formas de pagamento aceitas (ex: cartão de crédito, boleto bancário)  
+
+### Cenário 3: Dúvida não reconhecida pelo chatbot
+- **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
+- **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
+- **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
+- **E** deve oferecer a opção de ser redirecionado para o atendimento humano  
+
+### Cenário 4: Dúvida sobre política de devolução
+- **Dado** que o cliente pergunta sobre a política de devolução  
+- **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
+- **Então** o chatbot deve responder com a política de devolução da empresa  
+
+---
+
+## História de Usuário 5: Redirecionar para o Atendimento Humano
+**Como cliente, quero ser facilmente transferido para um atendente humano quando o chatbot não conseguir resolver meu problema.**
+
+### Cenário 1: Solicitação explícita de atendimento humano
+- **Dado** que o cliente deseja falar com um atendente  
+- **Quando** o chatbot recebe a mensagem "Quero falar com um atendente" ou "Preciso de ajuda humana"  
+- **Então** o chatbot deve confirmar que irá redirecionar o cliente  
+- **E** deve iniciar o processo de transferência para um atendente humano  
+
+### Cenário 2: Chatbot não consegue entender após várias tentativas
+- **Dado** que o chatbot não conseguiu entender a pergunta do cliente após 3 tentativas  
+- **Quando** o cliente faz a quarta pergunta  
+- **Então** o chatbot deve informar que não está conseguindo entender  
+- **E** deve oferecer a opção de ser redirecionado para o atendimento humano  
+
+### Cenário 3: Dúvida complexa identificada pelo chatbot
+- **Dado** que o cliente faz uma pergunta complexa sobre um problema específico  
+- **E** que o chatbot identifica que essa questão requer a intervenção de um especialista  
+- **Quando** o chatbot recebe a pergunta "Meu produto chegou com defeito, o que eu faço?"  
+- **Então** o chatbot deve informar que irá transferir o cliente para um atendente especializado em problemas de entrega  
+
+### Cenário 4: Cliente insatisfeito com as respostas do chatbot
+- **Dado** que o cliente expressa insatisfação com as respostas do chatbot (por exemplo, "Isso não ajuda", "Não é o que eu preciso")  
+- **Quando** o chatbot detecta a insatisfação  
+- **Então** o chatbot deve oferecer a opção de ser transferido para um atendente humano  
+
+---
+
+## História de Usuário 6: Receber Notificações sobre Pedidos
+**Como cliente, quero receber notificações sobre o status do meu pedido através do chatbot.**
+
+### Cenário 1: Notificação de pedido enviado
+- **Dado** que o pedido do cliente foi enviado  
+- **Quando** o status do pedido é atualizado para "Enviado"  
+- **Então** o chatbot deve enviar uma notificação ao cliente informando que o pedido foi enviado  
+
+### Cenário 2: Notificação de atraso no pedido
+- **Dado** que o pedido do cliente está atrasado  
+- **Quando** o status do pedido é atualizado para "Atrasado"  
+- **Então** o chatbot deve enviar uma notificação ao cliente informando sobre o atraso e oferecendo assistência adicional
