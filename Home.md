@@ -1,5 +1,6 @@
 # Welcome to the py-chatbot wiki!
 
+![imagem da cobrinha](https://github.com/JoaoMelloD/py-chatbot/blob/main/imagens/Cobrinha%20do%20Python%20-%20CupheadDesign.png)
 
 Este é a simulação de um projeto, trabalho sendo desenvolvido pela equipe: 
 - [gabrielpiomachado](https://github.com/gabrielpiomachado)
