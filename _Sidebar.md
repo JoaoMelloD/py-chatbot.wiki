@@ -2,4 +2,4 @@
 * [Simulação de projeto](https://github.com/JoaoMelloD/py-chatbot/wiki/Simulação-de-projeto)
 * [Apresentação](https://github.com/JoaoMelloD/py-chatbot/wiki/Apresentação)
 * [Documento de Requisitos](https://github.com/JoaoMelloD/py-chatbot/wiki/Documentação-de-Requisitos)
-* [Histórias de usuário](https://github.com/JoaoMelloD/py-chatbot/wiki/Histórias-de-Usuário-BDD)
+* [Documentação de Funcionalidades](https://github.com/JoaoMelloD/py-chatbot/wiki/Documentação-de-Funcionalidades)
