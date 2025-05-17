@@ -2,74 +2,73 @@
 
 - **História de Usuário 01:** Obter Respostas Rápidas sobre Pedidos.
 
-  **SENDO** um cliente com pedidos da empresa  
+  **SENDO** um cliente  
   **POSSO** obter respostas rápidas sobre meus pedidos  
-  **PARA** para não precisar ligar para o canal de atendimento, economizando tempo e melhorando a experiência do serviço
+  **PARA** para não precisar ligar para o canal de atendimento, economizando tempo e melhorando a experiência do serviço.
 
+  - **Cenário 1:** Pedido rastreado com sucesso.  
 
+    **Dado que** o cliente informa o número do pedido corretamente  
+    **Quando** solicitar o status do pedido ao chatbot  
+    **Então** o chatbot deve retornar o status atualizado do pedido . 
 
+  - **Cenário 2: Número de pedido inválido**  
 
+    **Dado** que o cliente fornece um número de pedido inválido  
+    **Quando** tentar rastrear o pedido  
+    **Então** o chatbot deve pedir que o cliente verifique e informe o número correto.
 
+  - **Cenário 3: Cliente não lembra o número do pedido**  
 
-
-
-
-
-
-
-**Cenário 1: Pedido rastreado com sucesso**  
-- **Dado** que o cliente informa o número do pedido corretamente  
-- **Quando** solicitar o status do pedido ao chatbot  
-- **Então** o chatbot deve retornar o status atualizado do pedido  
-
-**Cenário 2: Número de pedido inválido**  
-- **Dado** que o cliente fornece um número de pedido inválido  
-- **Quando** tentar rastrear o pedido  
-- **Então** o chatbot deve pedir que o cliente verifique e informe o número correto  
-
-**Cenário 3: Cliente não lembra o número do pedido**  
-- **Dado** que o cliente não lembra o número do pedido  
-- **Quando** perguntar sobre o status do pedido sem fornecer o número  
-- **Então** o chatbot deve orientar o cliente a encontrar o número do pedido (por exemplo, no e-mail de confirmação) ou oferecer assistência adicional  
+    **Dado** que o cliente não lembra o número do pedido  
+    **Quando** perguntar sobre o status do pedido sem fornecer o número  
+    **Então** o chatbot deve orientar o cliente a encontrar o número do pedido (por exemplo, no e-mail de confirmação) ou oferecer assistência adicional.
 
 ---
 
-## História de Usuário 2: Transferência para Atendimento Humano
-- **Quem?**: Cliente  
-- **O que?**: Ser transferido para um atendente humano  
-- **Por que?**: Para resolver meu problema rapidamente caso o chatbot não consiga, garantindo uma solução eficaz e aumentando minha satisfação  
+- **História de Usuário 02:** Transferência para Atendimento Humano
 
-**Cenário 1: Chatbot identifica dificuldade**  
-- **Dado** que o cliente já fez 3 tentativas sem solução  
-- **Quando** o chatbot detectar que não consegue resolver  
-- **Então** o cliente deve ser transferido automaticamente para atendimento humano  
+  **SENDO** um Cliente  
+  **POSSO** ser transferido para um atendente humano  
+  **PARA** resolver meu problema rapidamente caso o chatbot não consiga, garantindo uma solução eficaz e aumentando minha satisfação  
 
-**Cenário 2: Cliente solicita diretamente o atendimento humano**  
-- **Dado** que o cliente escreve "falar com atendente" ou similar  
-- **Quando** o chatbot interpretar essa intenção  
-- **Então** deve iniciar o redirecionamento para o suporte humano  
+  - **Cenário 1:** Chatbot identifica dificuldade   
 
-**Cenário 3: Chatbot não consegue responder a uma pergunta específica**  
-- **Dado** que o chatbot não possui a resposta para uma pergunta específica do cliente  
-- **Quando** o cliente faz a pergunta  
-- **Então** o chatbot deve informar que não possui a resposta e oferecer a opção de ser transferido para um atendente humano  
+    **Dado** que o cliente já fez 3 tentativas sem solução  
+    **Quando** o chatbot detectar que não consegue resolver  
+    **Então** o cliente deve ser transferido automaticamente para atendimento humano.  
+
+  - **Cenário 2:** Cliente solicita diretamente o atendimento humano
+
+    **Dado** que o cliente escreve "falar com atendente" ou similar  
+    **Quando** o chatbot interpretar essa intenção  
+    **Então** deve iniciar o redirecionamento para o suporte humano.  
+
+  - **Cenário 3:** Chatbot não consegue responder a uma pergunta específica  
+
+    **Dado** que o chatbot não possui a resposta para uma pergunta específica do cliente  
+    **Quando** o cliente faz a pergunta  
+    **Então** o chatbot deve informar que não possui a resposta e oferecer a opção de ser transferido para um atendente humano.  
 
 ---
 
-## História de Usuário 3: Saber os Horários de Atendimento da Loja
-- **Quem?**: Cliente  
-- **O que?**: Saber os horários de atendimento da loja  
-- **Por que?**: Para planejar minha visita ou contato com a loja, evitando transtornos e otimizando meu tempo  
+- **História de Usuário 03:** Saber os Horários de Atendimento da Loja
 
-**Cenário 1: Cliente pergunta o horário**  
-- **Dado** que o cliente pergunta "Qual o horário de funcionamento?"  
-- **Quando** o chatbot identificar essa pergunta  
-- **Então** deve responder com os horários atualizados  
+  **SENDO** um Cliente  
+  **POSSO** saber os horários de atendimento da loja  
+  **PARA** planejar minha visita ou contato com a loja, evitando transtornos e otimizando meu tempo.  
 
-**Cenário 2: Cliente pergunta sobre horários em feriados**  
-- **Dado** que o cliente pergunta sobre horários de atendimento em um feriado específico  
-- **Quando** o chatbot recebe a pergunta "Vocês estarão abertos no Natal?"  
-- **Então** o chatbot deve responder com os horários de atendimento para o feriado mencionado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional  
+  - **Cenário 1:** Cliente pergunta o horário 
+
+    **Dado** que o cliente pergunta "Qual o horário de funcionamento?"  
+    **Quando** o chatbot identificar essa pergunta  
+    **Então** deve responder com os horários atualizados.  
+
+  - **Cenário 2:** Cliente pergunta sobre horários em feriados  
+
+    **Dado** que o cliente pergunta sobre horários de atendimento em um feriado específico  
+    **Quando** o chatbot recebe a pergunta "Vocês estarão abertos no Natal?"  
+    **Então** o chatbot deve responder com os horários de atendimento para o feriado mencionado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional.  
 
 ---
 
