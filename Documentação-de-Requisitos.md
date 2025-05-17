@@ -1,6 +1,6 @@
 # Levantamento de Requisitos
 - **Requisito 01:** Rastreamento de Pedidos.  
-   O sistema deve permitir que os clientes consultem o status de seus pedidos informando o número do pedido, validem se o número está correto e recebam assistência caso o número seja inválido ou o cliente não o possua.
+   O chatbot deve permitir que os clientes consultem o status de seus pedidos informando o número do pedido, validem se o número está correto e recebam assistência caso o número seja inválido ou o cliente não o possua.
 ---
 - **Requisito 02:** Transferência para Atendimento Humano.  
    O sistema deve possibilitar a transferência do cliente para um atendente humano em casos de solicitações diretas, repetidas falhas na compreensão, questões complexas ou insatisfação com as respostas automáticas.
