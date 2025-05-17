@@ -1,9 +1,21 @@
 # Histórias de Usuário
 
-## História de Usuário 1: Obter Respostas Rápidas sobre Pedidos
-- **Quem?**: Cliente  
-- **O que?**: Obter respostas rápidas sobre meus pedidos  
-- **Por que?**: Para não precisar ligar para o suporte, economizando tempo e melhorando minha experiência com o serviço  
+- **História de Usuário 01:** Obter Respostas Rápidas sobre Pedidos.
+
+  **SENDO** um cliente com pedidos da empresa  
+  **POSSO** obter respostas rápidas sobre meus pedidos  
+  **PARA** para não precisar ligar para o canal de atendimento, economizando tempo e melhorando a experiência do serviço
+
+
+
+
+
+
+
+
+
+
+
 
 **Cenário 1: Pedido rastreado com sucesso**  
 - **Dado** que o cliente informa o número do pedido corretamente  
