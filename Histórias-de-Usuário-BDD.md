@@ -122,3 +122,5 @@
 - **Dado** que o pedido do cliente está atrasado  
 - **Quando** o status do pedido é atualizado para "Atrasado"  
 - **Então** o chatbot deve enviar uma notificação ao cliente informando sobre o atraso e oferecendo assistência adicional
+
+[⬆️ Ir para o topo](https://github.com/JoaoMelloD/py-chatbot/wiki/Histórias-de-Usuário-BDD)
