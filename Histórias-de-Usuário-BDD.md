@@ -1,4 +1,3 @@
-# Histórias de Usuário Adaptadas
 
 ## História de Usuário 1: Obter Respostas Rápidas sobre Pedidos
 - **Quem?**: Cliente  
