@@ -1,3 +1,5 @@
 * [Home](https://github.com/JoaoMelloD/py-chatbot/wiki)
-* [Histórias de usuário](https://github.com/JoaoMelloD/py-chatbot/wiki/Hist%C3%B3rias-de-Usuario-BDD)
-* [Simulação de projeto](https://github.com/JoaoMelloD/py-chatbot/wiki/Simula%C3%A7%C3%A3o-de-projeto)
+* [Histórias de usuário](https://github.com/JoaoMelloD/py-chatbot/wiki/Hostórias-de-Usuário-BDD)
+* [Simulação de projeto](https://github.com/JoaoMelloD/py-chatbot/wiki/Simulação-de-projeto)
+  * [H01 - Obter Respostas Rápidas sobre Pedidos](https://github.com/JoaoMelloD/py-chatbot/wiki/Histórias-de-Usuário-BDD#história-de-usuário-1-obter-respostas-rápidas-sobre-pedidos)
+  * [H06 - Receber notificações sobre pedidos](https://github.com/JoaoMelloD/py-chatbot/wiki/Hostórias-de-Usuário-BDD#história-de-usuário-6-receber-notificações-sobre-pedidos)
