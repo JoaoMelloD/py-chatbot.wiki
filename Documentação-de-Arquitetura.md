@@ -26,3 +26,20 @@ Um “robô de conversa” – ou chatbot – que responde automaticamente �
    - Perguntas que o bot não soube responder viram sugestões para ampliar o FAQ, tornando‑o cada vez mais esperto.
 
 ![fluxograma do chatbot](https://github.com/JoaoMelloD/py-chatbot/blob/main/imagens/fluxograma-chatbot.jpeg)
+
+### Principais tecnologias utilizadas:
+- **Python 3.12**
+  - **Motivos para adoção:**
+Python concentra o principal ecossistema de NLP — Rasa, spaCy e transformers — eliminando sobrecargas de integração. Sua sintaxe concisa, somada ao FastAPI assíncrono, viabiliza entregas rápidas com desempenho aceitável. A linguagem dispõe de SDKs oficiais para WhatsApp Cloud API, Zendesk, RabbitMQ, PostgreSQL e Prometheus, reduzindo esforço de integração.
+
+- **Github Wiki**
+  - **Motivos para adoção:**
+Fácil documentação e profissionalidade da plataforma.
+
+- **Github Projects**
+  - **Motivos para adoção:**
+Organização do Kambam do projeto e Cronograma sequencial.
+
+- **Figma**
+  - **Motivos para adoção:**
+Criação do protótipo.
