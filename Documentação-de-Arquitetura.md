@@ -25,3 +25,4 @@ Um “robô de conversa” – ou chatbot – que responde automaticamente �
 6. Aprendizado contínuo
    - Perguntas que o bot não soube responder viram sugestões para ampliar o FAQ, tornando‑o cada vez mais esperto.
 
+![fluxograma do chatbot](https://github.com/JoaoMelloD/py-chatbot/blob/main/imagens/fluxograma-chatbot.jpeg)
