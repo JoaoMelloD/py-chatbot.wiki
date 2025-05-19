@@ -106,42 +106,7 @@
 
 ---
 
-- **História de Usuário 05:** Redirecionar para o Atendimento Humano
-
-  **SENDO** um Cliente  
-  **POSSO**: Ser facilmente transferido para um atendente humano  
-  **PARA** resolver meu problema quando o chatbot não conseguir, garantindo uma solução eficiente e mantendo minha confiança no serviço.  
-
-  - **Cenário 1:** Solicitação explícita de atendimento humano
-  
-    **Dado** que o cliente deseja falar com um atendente  
-    **Quando** o chatbot recebe a mensagem "Quero falar com um atendente" ou "Preciso de ajuda humana"  
-    **Então** o chatbot deve confirmar que irá redirecionar o cliente  
-    **E** deve iniciar o processo de transferência para um atendente humano.  
-
-  - **Cenário 2:** Chatbot não consegue entender após várias tentativas  
-
-    **Dado** que o chatbot não conseguiu entender a pergunta do cliente após 3 tentativas  
-    **Quando** o cliente faz a quarta pergunta  
-    **Então** o chatbot deve informar que não está conseguindo entender  
-    **E** deve oferecer a opção de ser redirecionado para o atendimento humano.  
-
-  - **Cenário 3:** Dúvida complexa identificada pelo chatbot
-  
-    **Dado** que o cliente faz uma pergunta complexa sobre um problema específico  
-    **E** que o chatbot identifica que essa questão requer a intervenção de um especialista  
-    **Quando** o chatbot recebe a pergunta "Meu produto chegou com defeito, o que eu faço?"  
-    **Então** o chatbot deve informar que irá transferir o cliente para um atendente especializado em problemas de entrega.  
-
-  - **Cenário 4:** Cliente insatisfeito com as respostas do chatbot
-  
-    **Dado** que o cliente expressa insatisfação com as respostas do chatbot (por exemplo, "Isso não ajuda", "Não é o que eu preciso")  
-    **Quando** o chatbot detecta a insatisfação  
-    **Então** o chatbot deve oferecer a opção de ser transferido para um atendente humano.  
-
----
-
-- **História de Usuário 06:** Receber Notificações sobre Pedidos
+- **História de Usuário 05:** Receber Notificações sobre Pedidos
  
   **SENDO** um Cliente  
   **POSSO** receber notificações sobre o status do meu pedido através do chatbot  
