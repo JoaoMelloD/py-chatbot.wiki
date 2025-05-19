@@ -9,4 +9,7 @@
   - Filtrar solicitações simples, liberando os atendentes humanos para casos complexos;
   - Manter conversas fluídas nos canais digitais (site, app, WhatsApp, redes sociais) e transferir o cliente, com contexto preservado, quando a intervenção humana for necessária;
 - **Como?**
+  - Figma - protótipo da solução; 
+  - Github projects - ferramenta de gestão;
+  - Github Wiki - Documentação do projeto;
   - Python 3 – linguagem principal;
