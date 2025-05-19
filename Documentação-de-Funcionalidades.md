@@ -2,7 +2,7 @@
 
 - **História de Usuário 01:** Obter Respostas Rápidas sobre Pedidos.
 
-  **SENDO** um cliente  
+  **SENDO** um Cliente  
   **POSSO** obter respostas rápidas sobre meus pedidos  
   **PARA** para não precisar ligar para o canal de atendimento, economizando tempo e melhorando a experiência do serviço.
 
