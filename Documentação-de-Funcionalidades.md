@@ -103,23 +103,3 @@
     **Dado** que o cliente pergunta sobre a política de devolução  
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
     **Então** o chatbot deve responder com a política de devolução da empresa.  
-
----
-
-- **História de Usuário 05:** Receber Notificações sobre Pedidos
- 
-  **SENDO** um Cliente  
-  **POSSO** receber notificações sobre o status do meu pedido através do chatbot  
-  **PARA** me manter informado sobre o progresso do meu pedido em tempo real, aumentando minha confiança e satisfação com a compra.  
-
-  - **Cenário 1:** Notificação de pedido enviado
-  
-    **Dado** que o pedido do cliente foi enviado  
-    **Quando** o status do pedido é atualizado para "Enviado"  
-    **Então** o chatbot deve enviar uma notificação ao cliente informando que o pedido foi enviado.  
-
-  - **Cenário 2:** Notificação de atraso no pedido
-  
-    **Dado** que o pedido do cliente está atrasado  
-    **Quando** o status do pedido é atualizado para "Atrasado"  
-    **Então** o chatbot deve enviar uma notificação ao cliente informando sobre o atraso e oferecendo assistência adicional.
