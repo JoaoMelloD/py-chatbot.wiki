@@ -77,7 +77,7 @@
     **Dado** que o cliente pergunta sobre a política de devolução  
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
     **Então** o chatbot deve explicar as políticas de devolução da empresa  
-    **E**deve encaminhar um documento oficial com a política de devolução da empresa.
+    **E** deve encaminhar um documento oficial com a política de devolução da empresa.
  
   - **Cenário 4:** Dúvida sobre horários de atendimento
   
