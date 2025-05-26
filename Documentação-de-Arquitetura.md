@@ -9,6 +9,7 @@ Um “robô de conversa” – ou chatbot – que responde automaticamente �
  
 ### Escolha de Tecnologia
 Buscamos o uso de python como principal tecnologia por fatores como ecossistema já que o python possui ferramentas e bibliotecas robustas para integração com IA e NLP, além de sua facilidade de aprendizado e sua sintaxe limpa, que nos ajuda na hora de documentar.
+Como interface, preferimos pelo uso de tecnologias mais populares para a geração de interface, que no caso seria o React, visto que é a escolha que apresenta uma curva de aprendizado melhor além de um bom conhecimento da equipe em cima dessa tecnologia para o front-end.
 
 ### Como funciona?
 1. Cliente inicia o chat
