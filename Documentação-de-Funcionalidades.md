@@ -55,7 +55,7 @@
 - **História de Usuário 03:** Responder Dúvidas Frequentes
 
   **SENDO** um Cliente  
-  **POSSO** obter respostas para minhas dúvidas frequentes rapidamente através do chatbot  
+  **POSSO** obter respostas para minhas dúvidas frequentes rapidamente através do chatbot com inteligência artificial  
   **PARA** evitar a necessidade de contato com o suporte humano, reduzindo o tempo de espera e aumentando a eficiência do atendimento.  
 
   - **Cenário 1:** Dúvida sobre formas de pagamento aceitas  
@@ -69,14 +69,16 @@
     **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
     **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
     **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
+    **E** o chatbot deve perguntar se o cliente não quis dizer "outra pergunta" tentado entender sua dúvida  
     **E** deve oferecer a opção de ser redirecionado para o atendimento humano.  
 
   - **Cenário 3:** Dúvida sobre política de devolução
   
     **Dado** que o cliente pergunta sobre a política de devolução  
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
-    **Então** o chatbot deve encaminhar um documento com a política de devolução da empresa.
-
+    **Então** o chatbot deve explicar as políticas de devolução da empresa  
+    **E**deve encaminhar um documento oficial com a política de devolução da empresa.
+ 
   - **Cenário 4:** Dúvida sobre horários de atendimento
   
     **Dado** que o cliente pergunta sobre os horários de atendimento
