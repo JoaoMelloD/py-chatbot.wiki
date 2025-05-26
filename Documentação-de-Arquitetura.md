@@ -11,7 +11,7 @@ Um “robô de conversa” – ou chatbot – que responde automaticamente �
    - Pode ser no site, aplicativo, WhatsApp ou rede social.
 
 2. Chatbot analisa a mensagem
-   - Ele compara a dúvida com uma base de perguntas frequentes (FAQ) alimentada pela equipe.
+   - Ele compara a dúvida com uma base de conhecimento alimentada pela equipe.
 
 3. Dá a resposta automática
    - Se encontrar resposta, envia na hora.
@@ -23,13 +23,13 @@ Um “robô de conversa” – ou chatbot – que responde automaticamente �
    - Envia o histórico completo da conversa; o atendente assume sem o cliente precisar repetir tudo.
 
 6. Aprendizado contínuo
-   - Perguntas que o bot não soube responder viram sugestões para ampliar o FAQ, tornando‑o cada vez mais esperto.
+   - Perguntas que o bot não soube responder viram sugestões para ampliar a base de conhecimento, tornando‑o cada vez mais esperto.
 
 ![fluxograma do chatbot](https://github.com/JoaoMelloD/py-chatbot/blob/main/imagens/fluxograma-chatbot.jpeg)
 
 ### Principais tecnologias utilizadas:
 - **Python 3.12**
-  - Python concentra o principal ecossistema de NLP — Rasa, spaCy e transformers — eliminando sobrecargas de integração. Sua sintaxe concisa, somada ao FastAPI assíncrono, viabiliza entregas rápidas com desempenho aceitável. A linguagem dispõe de SDKs oficiais para WhatsApp Cloud API, Zendesk, RabbitMQ, PostgreSQL e Prometheus, reduzindo esforço de integração.
+  - Python reduzindo esforço de integração e tem a curva de aprendizado curta, é de fácil utilização.
 
 - **Github Wiki**
   - Fácil documentação e profissionalidade da plataforma.
