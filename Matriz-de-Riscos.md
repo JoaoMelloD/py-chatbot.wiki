@@ -25,3 +25,16 @@
 - Risco 8: Problema no ambiente de desenvolvimento (máquinas, internet, ferramentas locais).
 
 ---
+
+### Classificação dos Riscos
+
+| ID | Descrição do Risco                                                                  | Risco |
+|----|-------------------------------------------------------------------------------------|-------|
+| 1  | Adoecimento ou indisponibilidade                                                    | Baixa |
+| 2  | Sobrecarga pelo prazo                                                               | Média |
+| 3  | Bugs críticos em Python                                                             | Média |
+| 4  | Problema na integração pro humano                                                   | Média |
+| 5  | Mudança tardia pela diretoria                                                       | Baixa |
+| 6  | Má interpretação de requisito                                                       | Baixa |
+| 7  | Falha em ferramentas online                                                         | Média |
+| 8  | Ambiente local com problema                                                         | Baixa |
