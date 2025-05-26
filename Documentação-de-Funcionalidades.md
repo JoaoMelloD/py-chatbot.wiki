@@ -81,4 +81,5 @@
   
     **Dado** que o cliente pergunta sobre os horários de atendimento
     **Quando** o chatbot recebe a pergunta "Qual o horário de funcionamento?"  
-    **Então** o chatbot deve responder com os horários de atendimento inclusive em feriado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional.
+    **Então** o chatbot deve responder com os horários de atendimento inclusive em feriado, se disponível, ou informar que a informação não está 
+    disponível e oferecer assistência adicional.
