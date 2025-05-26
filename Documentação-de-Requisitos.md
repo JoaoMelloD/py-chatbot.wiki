@@ -5,5 +5,5 @@
 - **Requisito 02:** Transferência para Atendimento Humano.  
    O sistema deve possibilitar a transferência do cliente para um atendente humano em casos de solicitações diretas, repetidas falhas na compreensão, questões complexas ou insatisfação com as respostas automáticas.
 ---
-- **Requisito 03:** Respostas a Dúvidas Frequentes.  
-   O sistema deve fornecer respostas a perguntas comuns, como formas de pagamento, horários de atendimento, política de devolução, e redirecionar o cliente para atendimento humano quando não reconhecer a pergunta.
+- **Requisito 03:** Respostas a Dúvidas Frequentes com IA.  
+   O sistema deve fornecer respostas a perguntas comuns a partir do processamento via inteligencia artificial e machine learning, como formas de pagamento, horários de atendimento, política de devolução, e redirecionar o cliente para atendimento humano quando não reconhecer a pergunta.
