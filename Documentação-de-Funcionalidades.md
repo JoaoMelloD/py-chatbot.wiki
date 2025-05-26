@@ -44,11 +44,13 @@
     **Quando** o chatbot interpretar essa intenção  
     **Então** deve iniciar o redirecionamento para o suporte humano.  
 
-  - **Cenário 3:** Chatbot não consegue responder a uma pergunta específica  
-
-    **Dado** que o chatbot não possui a resposta para uma pergunta específica do cliente  
-    **Quando** o cliente faz a pergunta  
-    **Então** o chatbot deve informar que não possui a resposta e oferecer a opção de ser transferido para um atendente humano.  
+  - **Cenário 3:** Dúvida não reconhecida pelo chatbot
+  
+    **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
+    **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
+    **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
+    **E** o chatbot deve perguntar se o cliente não quis dizer "outra pergunta" tentado entender sua dúvida  
+    **E** deve oferecer a opção de ser redirecionado para o atendimento humano.
 
 ---
 
@@ -62,24 +64,16 @@
 
     **Dado** que o cliente pergunta sobre as formas de pagamento  
     **Quando** o chatbot recebe a pergunta "Quais formas de pagamento vocês aceitam?"  
-    **Então** o chatbot deve listar as formas de pagamento aceitas (ex: cartão de crédito, boleto bancário).  
+    **Então** o chatbot deve listar as formas de pagamento aceitas (ex: cartão de crédito, boleto bancário).    
 
-  - **Cenário 2:** Dúvida não reconhecida pelo chatbot
-  
-    **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
-    **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
-    **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
-    **E** o chatbot deve perguntar se o cliente não quis dizer "outra pergunta" tentado entender sua dúvida  
-    **E** deve oferecer a opção de ser redirecionado para o atendimento humano.  
-
-  - **Cenário 3:** Dúvida sobre política de devolução
+  - **Cenário 2:** Dúvida sobre política de devolução
   
     **Dado** que o cliente pergunta sobre a política de devolução  
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
     **Então** o chatbot deve explicar as políticas de devolução da empresa  
     **E** deve encaminhar um documento oficial com a política de devolução da empresa.
  
-  - **Cenário 4:** Dúvida sobre horários de atendimento
+  - **Cenário 3:** Dúvida sobre horários de atendimento
   
     **Dado** que o cliente pergunta sobre os horários de atendimento
     **Quando** o chatbot recebe a pergunta "Qual o horário de funcionamento?"  
