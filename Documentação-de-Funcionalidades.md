@@ -52,7 +52,7 @@
 
 ---
 
-- **História de Usuário 04:** Responder Dúvidas Frequentes
+- **História de Usuário 03:** Responder Dúvidas Frequentes
 
   **SENDO** um Cliente  
   **POSSO** obter respostas para minhas dúvidas frequentes rapidamente através do chatbot  
@@ -77,7 +77,7 @@
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
     **Então** o chatbot deve encaminhar um documento com a política de devolução da empresa.
 
- - **Cenário 4:** Dúvida sobre horários de atendimento
+  - **Cenário 4:** Dúvida sobre horários de atendimento
   
     **Dado** que o cliente pergunta sobre os horários de atendimento
     **Quando** o chatbot recebe a pergunta "Qual o horário de funcionamento?"  
