@@ -36,7 +36,7 @@
 |   4   | Problema na integração de transferência                                             | Média         | Alto    |
 |   5   | Mudança tardia pela diretoria                                                       | Baixa         | Médio   |
 |   6   | Má interpretação de requisito                                                       | Baixa         | Alto    |
-|   7   | Falha em ferramentas online                                                         | Média         | Médio   |
+|   7   | Falha em ferramentas online                                                         | Baixa         | Médio   |
 |   8   | Ambiente local com problema                                                         | Baixa         | Médio   |
 
 
@@ -48,8 +48,8 @@
 |  2    | Reduzir                          | Gestão rígida do tempo, evitar retrabalho, daily meetings eficientes e foco.                          |
 |  3    | Reduzir                          | Adotar testes unitários, revisão de código.                                                           |
 |  4    | Evitar                           | Testar intensamente o fluxo de transição, validar e revisar antecipadamente.                          |
-|  5    | Aceitar                          | Reservar margem de tempo para ajustes solicitados pela diretoria na reta final.                       |
-|  6    | Reduzir                          | Validação constante dos requisitos diretamente com a diretoria antes de fechar cada entrega.          |
-|  7    | Aceitar                          | Ter cópias offline dos materiais críticos e plano alternativo se ferramentas caírem.                  |
-|  8    | Aceitar                          | Ter máquinas de backup e suporte rápido de TI.                                                        |
+|  5    | Reduzir                          | Reservar margem de tempo para ajustes solicitados pela diretoria na reta final.                       |
+|  6    | Reduzir                          | Validação do sprint review diretamente com o cliente e a diretoria antes de fechar cada entrega.      |
+|  7    | Reduzir                          | Ter cópias offline dos materiais críticos e plano alternativo se ferramentas caírem.                  |
+|  8    | Reduzir                          | Ter máquinas de backup e suporte rápido de TI.                                                        |
 
