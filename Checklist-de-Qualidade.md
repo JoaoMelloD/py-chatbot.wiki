@@ -2,24 +2,29 @@
 
 ### 1. Funcionalidade
 
-- [ ]  O bot responde os usuários conforme as duvidas recebidas dos clientes.
-- [ ]  O bot encaminha para um atendente caso identifique que a pergunta está fora do que foi programado para responder.
+- [ ]  O bot responde os usuários conforme as duvidas recebidas dos clientes?
+- [ ]  O bot encaminha para um atendente caso identifique que a pergunta está fora do que foi programado para responder?
 
 ### 2. Usabilidade
 
-- [ ]  O bot é simples de utilizar, pode se conectar e deixar ligando a um numero da empresa ou até mesmo em uma interface.
+- [ ]  O bot é simples de utilizar?
+- [ ]  Pode se conectar e deixar ligando a um numero da empresa?
 
 ### 3. Confiabilidade
 
-- [ ]  O software é estável, suas respostas são com base na situação em que lhe é perguntado e definido como será sua resposta conforme a essas situações.
+- [ ]  O software é estável?
+- [ ]  Suas respostas são com base na situação em que lhe é perguntado?
+- [ ]  Suas respostas são conforme é definido como será sua resposta conforme as situações?
 
 ### 4. Desempenho
 
-- [ ]  O software responde rapidamente num prazo de até 3 no máximo e não consome recursos excessivos
+- [ ]  O software responde rapidamente?
+- [ ]  Não consome recursos excessivos?
 
 ### 5. Segurança
 
-- [ ]  O software protege os dados e impede acessos não autorizados,
+- [ ]  O software protege os dados?
+- [ ]  Impede acessos não autorizados?
 
 ### 6. Compatibilidade
 
@@ -27,5 +32,6 @@
 
 ### 7. Testes
 
-- [ ]  O software foi testado adequadamente em diferentes cenários, sendo adaptado para diferentes usuarios?
-- [ ]  Testado com vários usuários simultaneamente
+- [ ]  O software foi testado adequadamente em diferentes cenários?
+- [ ]  É adaptado para diferentes usuários?
+- [ ]  Testado com vários usuários simultaneamente?
