@@ -12,7 +12,7 @@
     **Quando** solicitar o status do pedido ao chatbot  
     **Então** o chatbot deve retornar o status atualizado do pedido . 
 
-  - **Cenário 2: Número de pedido inválido**  
+  - **Cenário 2:** Número de pedido inválido  
 
     **Dado** que o cliente fornece um número de pedido inválido ou não sabe o número do pedido
     **Quando** tentar rastrear o pedido  
