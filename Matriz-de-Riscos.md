@@ -14,7 +14,7 @@
 
 ### Requisitos
 
-- Risco 5: Alteração solicitada pela diretoria em cima da hora.
+- Risco 5: Alteração solicitada pela "diretoria" em cima da hora.
 - Risco 6: Algum requisito foi mal interpretado e só é percebido na fase final.
 
 ---
