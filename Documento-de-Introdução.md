@@ -1,6 +1,6 @@
 # Introdução
 - **O que?**
-  - Uma grande empresa fr logística deseja reduzir a sobrecarga no suporte ao cliente e decidiu implementar um chatbot inteligente que atende automaticamente dúvidas comuns dos clientes e, quando necessário, passa a conversa para um atendente humano, funcionando nos principais canais da empresa.
+  - Uma grande empresa de logística deseja reduzir a sobrecarga no suporte ao cliente e decidiu implementar um chatbot inteligente que atende automaticamente dúvidas comuns dos clientes e, quando necessário, passa a conversa para um atendente humano, funcionando nos principais canais da empresa.
 - **Para quem?**
   - Clientes da empresa que buscam suporte rápido e prático;
   - Equipe de atendimento, que ganha alívio da demanda repetitiva;
