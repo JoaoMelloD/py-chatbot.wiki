@@ -52,73 +52,33 @@
 
 ---
 
-- **História de Usuário 03:** Saber os Horários de Atendimento da Loja
-
-  **SENDO** um Cliente  
-  **POSSO** saber os horários de atendimento da loja  
-  **PARA** planejar minha visita ou contato com a loja, evitando transtornos e otimizando meu tempo.  
-
-  - **Cenário 1:** Cliente pergunta o horário 
-
-    **Dado** que o cliente pergunta "Qual o horário de funcionamento?"  
-    **Quando** o chatbot identificar essa pergunta  
-    **Então** deve responder com os horários atualizados.  
-
-  - **Cenário 2:** Cliente pergunta sobre horários em feriados  
-
-    **Dado** que o cliente pergunta sobre horários de atendimento em um feriado específico  
-    **Quando** o chatbot recebe a pergunta "Vocês estarão abertos no Natal?"  
-    **Então** o chatbot deve responder com os horários de atendimento para o feriado mencionado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional.  
-
----
-
 - **História de Usuário 04:** Responder Dúvidas Frequentes
 
   **SENDO** um Cliente  
   **POSSO** obter respostas para minhas dúvidas frequentes rapidamente através do chatbot  
   **PARA** evitar a necessidade de contato com o suporte humano, reduzindo o tempo de espera e aumentando a eficiência do atendimento.  
 
-  - **Cenário 1:** Dúvida sobre o status de um pedido (pedido existente)
-  
-    **Dado** que o cliente pergunta sobre o status do pedido com número "12345"  
-    **E** que o pedido "12345" está com o status "Em trânsito"  
-    **Quando** o chatbot recebe a pergunta "Qual o status do meu pedido 12345?"  
-    **Então** o chatbot deve responder que o pedido "12345" está "Em trânsito".  
-
-  - **Cenário 2:** Dúvida sobre formas de pagamento aceitas  
+  - **Cenário 1:** Dúvida sobre formas de pagamento aceitas  
 
     **Dado** que o cliente pergunta sobre as formas de pagamento  
     **Quando** o chatbot recebe a pergunta "Quais formas de pagamento vocês aceitam?"  
     **Então** o chatbot deve listar as formas de pagamento aceitas (ex: cartão de crédito, boleto bancário).  
 
-  - **Cenário 3:** Dúvida não reconhecida pelo chatbot
+  - **Cenário 2:** Dúvida não reconhecida pelo chatbot
   
     **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
     **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
     **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
     **E** deve oferecer a opção de ser redirecionado para o atendimento humano.  
 
-  - **Cenário 4:** Dúvida sobre política de devolução
+  - **Cenário 3:** Dúvida sobre política de devolução
   
     **Dado** que o cliente pergunta sobre a política de devolução  
     **Quando** o chatbot recebe a pergunta "Qual é a política de devolução da empresa?"  
-    **Então** o chatbot deve encaminhar para um atendente humano.
+    **Então** o chatbot deve encaminhar um documento com a política de devolução da empresa.
 
-- **História de Usuário 05:** Receber Notificações sobre Pedidos
-
-  **SENDO** um Cliente  
-  **POSSO** receber notificações sobre o status do meu pedido através do chatbot  
-  **PARA** me manter informado sobre o progresso do meu pedido em tempo real, aumentando minha confiança e satisfação com a compra.  
-
-  - **Cenário 1:** Notificação de pedido enviado
-
-    **Dado** que o pedido do cliente foi enviado  
-    **Quando** o status do pedido é atualizado para "Enviado"  
-    **Então** o chatbot deve enviar uma notificação ao cliente informando que o pedido foi enviado.  
-
-  - **Cenário 2:** Notificação de atraso no pedido
-
-    **Dado** que o pedido do cliente está atrasado  
-    **Quando** o status do pedido é atualizado para "Atrasado"  
-    **Então** o chatbot deve enviar uma notificação ao cliente informando sobre o atraso e oferecendo assistência adicional.
-    **Então** o chatbot deve responder com a política de devolução da empresa.  
+ - **Cenário 4:** Dúvida sobre horários de atendimento
+  
+    **Dado** que o cliente pergunta sobre os horários de atendimento
+    **Quando** o chatbot recebe a pergunta "Qual o horário de funcionamento?"  
+    **Então** o chatbot deve responder com os horários de atendimento inclusive em feriado, se disponível, ou informar que a informação não está disponível e oferecer assistência adicional.
