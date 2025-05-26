@@ -1,4 +1,9 @@
 ### Visão Geral
+
+### Escolha de Tecnologia
+Buscamos o uso de python como principal tecnologia por fatores como ecossistema já que o python possui ferramentas e bibliotecas robustas para integração com IA e NLP, além de sua facilidade de aprendizado e sua sintaxe limpa, que nos ajuda na hora de documentar.
+
+### Premissa de Projeto
 Um “robô de conversa” – ou chatbot – que responde automaticamente às dúvidas mais comuns dos clientes. Quando a pergunta foge do script ou exige atenção especial, ele chama um atendente humano e entrega toda a conversa já ocorrida para que o atendente continue sem perda de contexto.
 - Quem se beneficia?
 
