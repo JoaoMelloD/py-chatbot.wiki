@@ -33,7 +33,7 @@
 |   1   | Adoecimento ou indisponibilidade                                                    | Baixa         | Alto    |
 |   2   | Sobrecarga pelo prazo                                                               | Média         | Alto    |
 |   3   | Bugs críticos em Python                                                             | Média         | Alto    |
-|   4   | Problema na integração pro humano                                                   | Média         | Alto    |
+|   4   | Problema na integração de transferência                                             | Média         | Alto    |
 |   5   | Mudança tardia pela diretoria                                                       | Baixa         | Médio   |
 |   6   | Má interpretação de requisito                                                       | Baixa         | Alto    |
 |   7   | Falha em ferramentas online                                                         | Média         | Médio   |
@@ -47,7 +47,7 @@
 |  1    | Aceitar                          | Compartilhar conhecimento na equipe; redistribuir tarefas rapidamente se ocorrer.                     |
 |  2    | Reduzir                          | Gestão rígida do tempo, evitar retrabalho, daily meetings eficientes e foco.                          |
 |  3    | Reduzir                          | Adotar testes unitários, revisão de código.                                                           |
-|  4    | Reduzir                          | Testar intensamente o fluxo de transição, validar e revisar antecipadamente.                          |
+|  4    | Evitar                           | Testar intensamente o fluxo de transição, validar e revisar antecipadamente.                          |
 |  5    | Aceitar                          | Reservar margem de tempo para ajustes solicitados pela diretoria na reta final.                       |
 |  6    | Reduzir                          | Validação constante dos requisitos diretamente com a diretoria antes de fechar cada entrega.          |
 |  7    | Aceitar                          | Ter cópias offline dos materiais críticos e plano alternativo se ferramentas caírem.                  |
