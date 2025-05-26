@@ -1,10 +1,10 @@
 # Histórias de Usuário
 
-- **História de Usuário 01:** Obter Respostas Rápidas sobre Pedidos.
+- **História de Usuário 01:** Obter Respostas sobre Pedidos.
 
   **SENDO** um Cliente  
-  **POSSO** obter respostas rápidas sobre meus pedidos  
-  **PARA** para não precisar ligar para o canal de atendimento, economizando tempo e melhorando a experiência do serviço.
+  **POSSO** obter respostas sobre meus pedidos  
+  **PARA** para não precisar ligar para o canal de atendimento.
 
   - **Cenário 1:** Pedido rastreado com sucesso.  
 
@@ -14,15 +14,11 @@
 
   - **Cenário 2: Número de pedido inválido**  
 
-    **Dado** que o cliente fornece um número de pedido inválido  
+    **Dado** que o cliente fornece um número de pedido inválido ou não sabe o número do pedido
     **Quando** tentar rastrear o pedido  
-    **Então** o chatbot deve pedir que o cliente verifique e informe o número correto.
-
-  - **Cenário 3: Cliente não lembra o número do pedido**  
-
-    **Dado** que o cliente não lembra o número do pedido  
-    **Quando** perguntar sobre o status do pedido sem fornecer o número  
-    **Então** o chatbot deve orientar o cliente a encontrar o número do pedido (por exemplo, no e-mail de confirmação) ou oferecer assistência adicional.
+    **Então** o chatbot deve pedir que o cliente informe o seu cpf
+    **E** enviar uma lista com os pedidos relacionados ao cliente
+    **E** perguntar se o pedido que o cliente está buscando se encontra na lista.
 
 ---
 
@@ -30,7 +26,7 @@
 
   **SENDO** um Cliente  
   **POSSO** ser transferido para um atendente humano  
-  **PARA** resolver meu problema rapidamente caso o chatbot não consiga, garantindo uma solução eficaz e aumentando minha satisfação  
+  **PARA** resolver meu problema caso o chatbot não consiga.
 
   - **Cenário 1:** Chatbot identifica dificuldade   
 
@@ -57,8 +53,8 @@
 - **História de Usuário 03:** Responder Dúvidas Frequentes
 
   **SENDO** um Cliente  
-  **POSSO** obter respostas para minhas dúvidas frequentes rapidamente através do chatbot com inteligência artificial  
-  **PARA** evitar a necessidade de contato com o suporte humano, reduzindo o tempo de espera e aumentando a eficiência do atendimento.  
+  **POSSO** obter respostas para minhas dúvidas frequentes através do chatbot com inteligência artificial  
+  **PARA** evitar a necessidade de contato com o suporte humano.  
 
   - **Cenário 1:** Dúvida sobre formas de pagamento aceitas  
 
