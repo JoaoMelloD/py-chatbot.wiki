@@ -42,14 +42,14 @@
 
 ### Estratégias de Resposta aos Riscos
 
-| Risco | Estratégia                             | Ação                                                                                         |
-|-------|----------------------------------------|----------------------------------------------------------------------------------------------|
-|   1   | Aceitar (com contingência)             | Compartilhar conhecimento na equipe; redistribuir tarefas rapidamente se ocorrer.            |
-|   2   | Reduzir                                | Gestão rígida do tempo, evitar retrabalho, daily meetings eficientes e foco.                 |
-|   3   | Reduzir                                | Adotar testes unitários, revisão de código e pair programming.                               |
-|   4   | Reduzir                                | Testar intensamente o fluxo de transição, validar casos de borda e revisar antecipadamente.  |
-|   5   | Aceitar (com contingência)             | Reservar margem de tempo para ajustes solicitados pela diretoria na reta final.              |
-|   6   | Reduzir                                | Validação constante dos requisitos diretamente com a diretoria antes de fechar cada entrega. |
-|   7   | Aceitar                                | Ter cópias offline dos materiais críticos e plano alternativo se ferramentas caírem.         |
-|   8   | Aceitar                                | Ter máquinas de backup e suporte rápido de TI.                                               |
+| Risco | Estratégia                       | Ação                                                                                                |
+|-----|----------------------------------|-------------------------------------------------------------------------------------------------------|
+|  1  | Aceitar (com contingência)       | Compartilhar conhecimento na equipe; redistribuir tarefas rapidamente se ocorrer.                     |
+|  2  | Reduzir                          | Gestão rígida do tempo, evitar retrabalho, daily meetings eficientes e foco.                          |
+|  3  | Reduzir                          | Adotar testes unitários, revisão de código e pair programming.                                        |
+|  4  | Reduzir                          | Testar intensamente o fluxo de transição, validar casos de borda e revisar antecipadamente.           |
+|  5  | Aceitar (com contingência)       | Reservar margem de tempo para ajustes solicitados pela diretoria na reta final.                       |
+|  6  | Reduzir                          | Validação constante dos requisitos diretamente com a diretoria antes de fechar cada entrega.          |
+|  7  | Aceitar                          | Ter cópias offline dos materiais críticos e plano alternativo se ferramentas caírem.                  |
+|  8  | Aceitar                          | Ter máquinas de backup e suporte rápido de TI.                                                        |
 
