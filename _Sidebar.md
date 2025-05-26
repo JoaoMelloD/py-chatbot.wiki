@@ -4,3 +4,4 @@
 * [Documentação de Funcionalidades](https://github.com/JoaoMelloD/py-chatbot/wiki/Documentação-de-Funcionalidades)
 * [Documentação de Arquitetura](https://github.com/JoaoMelloD/py-chatbot/wiki/Documentação-de-Arquitetura)
 * [Checklist de Qualidade](https://github.com/JoaoMelloD/py-chatbot/wiki/Checklist-de-Qualidade)
+* [Matriz de Riscos](https://github.com/JoaoMelloD/py-chatbot/wiki/Matriz-de-Riscos)
