@@ -32,18 +32,20 @@
 
     **Dado** que o cliente já fez 3 tentativas sem solução  
     **Quando** o chatbot detectar que não consegue resolver  
-    **Então** o cliente deve ser transferido automaticamente para atendimento humano.  
+    **Então** o chatbot deve enviar uma mensagem dizendo que será transferido para atendimento humano
+    **E** o cliente deve ser transferido automaticamente para atendimento humano.  
 
   - **Cenário 2:** Cliente solicita diretamente o atendimento humano
 
     **Dado** que o cliente escreve "falar com atendente" ou similar  
     **Quando** o chatbot interpretar essa intenção  
-    **Então** deve iniciar o redirecionamento para o suporte humano.  
+    **Então** pedir informações adicionais sobre o problema 
+    **E** deve iniciar o redirecionamento para o suporte humano.  
 
   - **Cenário 3:** Dúvida não reconhecida pelo chatbot
   
     **Dado** que o cliente faz uma pergunta que não está na base de conhecimento do chatbot  
-    **Quando** o chatbot recebe a pergunta "Como faço para trocar um produto que comprei há 3 meses?"  
+    **Quando** o chatbot recebe a pergunta  
     **Então** o chatbot deve informar que não possui a resposta para essa pergunta  
     **E** o chatbot deve perguntar se o cliente não quis dizer "outra pergunta" tentado entender sua dúvida  
     **E** deve oferecer a opção de ser redirecionado para o atendimento humano.
