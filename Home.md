@@ -7,3 +7,5 @@ Este é a simulação de um projeto, trabalho sendo desenvolvido pela equipe:
 - [JoaoMelloD](https://github.com/JoaoMelloD)
 - [JulianograuEcorte](https://github.com/JulianograuEcorte)
 - [iasmimcabralgabiatto](https://github.com/iasmimcabralgabiatto)
+
+Link do Figma: https://www.figma.com/proto/dzwrgsz2QgIGZ1pkYowxct/Untitled?node-id=1-2&p=f&t=O9FbpGrnwoUFqEMX-1&scaling=contain&content-scaling=fixed&page-id=0%3A1
