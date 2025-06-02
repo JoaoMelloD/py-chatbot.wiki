@@ -8,9 +8,9 @@
 
   - **Cenário 1:** Pedido rastreado com sucesso.  
 
-    **Dado que** o cliente informa o número do pedido corretamente  
-    **Quando** solicitar o status do pedido ao chatbot  
-    **Então** o chatbot deve retornar o status atualizado do pedido . 
+    **Dado que** o cliente informa o número do cpf  
+    **Quando** solicitar o status dos pedidos ao chatbot  
+    **Então** o chatbot deve retornar o status contendo todos os pedidos daquele cpf. 
 
   - **Cenário 2:** Número de pedido inválido  
 
